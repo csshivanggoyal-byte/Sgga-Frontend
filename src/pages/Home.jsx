@@ -1,5 +1,6 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ReactTyped } from "react-typed";
+import { Link } from "react-router-dom";
 
 export default function Home() {
   // Parallax logic
@@ -78,8 +79,8 @@ export default function Home() {
             transition={{ delay: 0.5 }}
             className="mt-8 flex gap-4"
           >
-            <a
-              href="/services"
+            <Link
+              to="/services"
               className="px-6 py-3 bg-brand-blue text-white font-medium
                        hover:bg-white hover:text-brand-blue 
                        transition-all duration-200 ease-out 
@@ -87,16 +88,16 @@ export default function Home() {
 focus:ring-2 focus:ring-brand-blue/40"
             >
               Our Services
-            </a>
+            </Link>
 
-            <a
-              href="/contact"
+            <Link
+              to="/contact"
               className="px-6 py-3 border-2 border-white text-white font-medium
                        hover:bg-white hover:text-brand-dark
                        transition-all duration-200"
             >
               Contact Us
-            </a>
+            </Link>
           </motion.div>
         </div>
       </section>
